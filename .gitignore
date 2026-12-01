@@ -1,0 +1,9 @@
+# direnv
+.envrc
+
+# mix build output
+_build
+
+# AoC input files
+input.txt
+
